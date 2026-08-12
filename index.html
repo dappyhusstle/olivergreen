@@ -2,256 +2,121 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
-<title>Buc-ee's Road Trip Haul - Claim Your $500</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Olive Garden Rewards - Claim Your $750</title>
 <style>
-  * { margin:0; padding:0; box-sizing:border-box; }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
-    background:#ffffff;
-    color:#1a1a1a;
-    display:flex;
-    justify-content:center;
-  }
-  .wrap { width:100%; max-width:430px; min-height:100vh; background:#ffffff; }
+  * { margin: 0; padding: 0; box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  body { background: #f7f5f0; color: #1a1a1a; }
+  .wrap { max-width: 430px; margin: 0 auto; background: #ffffff; min-height: 100vh; }
 
-  .topbar {
-    display:flex; align-items:center; justify-content:center;
-    padding:14px 16px;
-    border-bottom:1px solid #f0e6d8;
-  }
-  .topbar .logo {
-    font-weight:800; font-size:20px; color:#B3181E; letter-spacing:0.5px;
-  }
-  .topbar .logo span { color:#E08A1E; }
+  .topbar { background: #4c5c2f; padding: 14px 20px; display: flex; align-items: center; gap: 10px; }
+  .topbar .badge { background: #d9a441; color: #2b2b12; font-weight: 700; font-size: 13px; padding: 4px 10px; border-radius: 4px; }
+  .topbar .brand { color: #fff; font-weight: 700; font-size: 17px; letter-spacing: 0.3px; }
 
-  .hero {
-    background: linear-gradient(180deg,#FFF6E9 0%, #ffffff 100%);
-    padding:22px 20px 18px;
-    text-align:center;
-  }
-  .hero-badge {
-    display:inline-block;
-    background:#B3181E;
-    color:#fff;
-    font-size:12px;
-    font-weight:700;
-    padding:5px 12px;
-    border-radius:20px;
-    margin-bottom:14px;
-    letter-spacing:0.3px;
-  }
-  .hero h1 {
-    font-size:24px;
-    line-height:1.25;
-    font-weight:800;
-    color:#1a1a1a;
-    margin-bottom:8px;
-  }
-  .hero h1 .amt { color:#B3181E; }
-  .hero p.sub {
-    font-size:14.5px;
-    color:#5a5a5a;
-    line-height:1.4;
-    max-width:340px;
-    margin:0 auto;
-  }
+  .step-tag { text-align: center; background: #eef0e6; color: #4c5c2f; font-size: 13px; font-weight: 700; padding: 8px 0; letter-spacing: 0.3px; }
 
-  .step2-banner {
-    margin:18px 20px 0;
-    background:#FFF1D6;
-    border:1px solid #F1D9A6;
-    border-radius:10px;
-    padding:12px 14px;
-    text-align:center;
-  }
-  .step2-banner strong { color:#8A5A00; font-size:14px; }
-  .step2-banner span { display:block; font-size:12.5px; color:#8A5A00; margin-top:2px; opacity:0.85; }
+  .hero { padding: 24px 20px 18px; text-align: center; }
+  .hero h1 { font-size: 24px; line-height: 1.3; color: #2b2b12; font-weight: 800; }
+  .hero .amount { color: #4c5c2f; font-size: 30px; }
+  .hero p { margin-top: 8px; color: #555; font-size: 14px; }
 
-  .steps {
-    padding:20px 20px 6px;
-  }
-  .steps h2 {
-    font-size:15px;
-    font-weight:700;
-    color:#1a1a1a;
-    margin-bottom:12px;
-  }
-  .step-item {
-    display:flex;
-    align-items:flex-start;
-    gap:12px;
-    padding:12px 0;
-    border-bottom:1px solid #f2ede4;
-  }
-  .step-item:last-child { border-bottom:none; }
-  .step-num {
-    flex-shrink:0;
-    width:26px; height:26px;
-    border-radius:50%;
-    background:#B3181E;
-    color:#fff;
-    font-size:13px;
-    font-weight:800;
-    display:flex; align-items:center; justify-content:center;
-  }
-  .step-text { font-size:14.5px; color:#333; line-height:1.4; padding-top:2px; }
-  .step-text b { color:#1a1a1a; }
+  .trust-strip { display: flex; justify-content: space-between; padding: 12px 20px; background: #faf8f2; border-top: 1px solid #eee; border-bottom: 1px solid #eee; font-size: 11px; color: #4c5c2f; font-weight: 700; text-align: center; }
+  .trust-strip div { flex: 1; }
 
-  .cta-wrap { padding:18px 20px 6px; }
-  .cta-btn {
-    display:block;
-    width:100%;
-    text-align:center;
-    background:#B3181E;
-    color:#ffffff;
-    font-size:16.5px;
-    font-weight:800;
-    padding:15px 0;
-    border-radius:10px;
-    text-decoration:none;
-    letter-spacing:0.3px;
-  }
-  .cta-sub {
-    text-align:center;
-    font-size:11.5px;
-    color:#8a8a8a;
-    margin-top:8px;
-  }
+  .cta-btn { display: block; text-align: center; background: #4c5c2f; color: #fff; text-decoration: none; font-weight: 700; font-size: 16px; padding: 15px 0; margin: 20px 20px; border-radius: 8px; }
+  .cta-btn:active { opacity: 0.85; }
+  .cta-sub { text-align: center; font-size: 11px; color: #888; margin-top: -12px; margin-bottom: 20px; }
 
-  .trust-row {
-    display:flex;
-    justify-content:space-between;
-    padding:16px 20px;
-    gap:8px;
-  }
-  .trust-item {
-    flex:1;
-    text-align:center;
-    font-size:11px;
-    color:#5a5a5a;
-    background:#FBF6EC;
-    border-radius:8px;
-    padding:10px 4px;
-  }
-  .trust-item b { display:block; font-size:13px; color:#1a1a1a; margin-bottom:2px; }
+  .steps { padding: 4px 20px 10px; }
+  .steps h2 { font-size: 16px; color: #2b2b12; margin-bottom: 14px; text-align: center; }
+  .step { display: flex; gap: 12px; margin-bottom: 16px; align-items: flex-start; }
+  .step .num { background: #4c5c2f; color: #fff; width: 26px; height: 26px; min-width: 26px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 13px; }
+  .step .txt { font-size: 14px; color: #333; padding-top: 3px; }
+  .step .txt b { color: #1a1a1a; }
 
-  .faq {
-    padding:10px 20px 20px;
-  }
-  .faq h3 {
-    font-size:15px;
-    font-weight:700;
-    margin-bottom:10px;
-    color:#1a1a1a;
-  }
-  .faq-item {
-    padding:12px 0;
-    border-bottom:1px solid #f2ede4;
-  }
-  .faq-item:last-child { border-bottom:none; }
-  .faq-item .q {
-    font-size:13.5px;
-    font-weight:700;
-    color:#1a1a1a;
-    margin-bottom:4px;
-  }
-  .faq-item .a {
-    font-size:13px;
-    color:#5a5a5a;
-    line-height:1.45;
-  }
+  .social-proof { margin: 10px 20px 20px; background: #faf8f2; border-radius: 8px; padding: 14px; font-size: 13px; color: #4c5c2f; text-align: center; font-weight: 600; }
 
-  .cta-wrap.second { padding-top:4px; padding-bottom:20px; }
+  .faq { padding: 10px 20px 30px; }
+  .faq h2 { font-size: 16px; color: #2b2b12; margin-bottom: 12px; text-align: center; }
+  .faq-item { border-bottom: 1px solid #eee; padding: 12px 0; }
+  .faq-item .q { font-weight: 700; font-size: 13.5px; color: #1a1a1a; margin-bottom: 4px; }
+  .faq-item .a { font-size: 13px; color: #666; line-height: 1.4; }
 
-  footer {
-    padding:16px 20px 28px;
-    border-top:1px solid #f0e6d8;
-  }
-  footer p {
-    font-size:10.5px;
-    color:#9a9a9a;
-    line-height:1.5;
-    text-align:center;
-  }
+  .footer { padding: 16px 20px 30px; font-size: 10.5px; color: #999; line-height: 1.5; text-align: center; }
 </style>
 </head>
 <body>
 <div class="wrap">
 
   <div class="topbar">
-    <div class="logo">BUC-EE'S <span>REWARDS</span></div>
+    <span class="badge">$750</span>
+    <span class="brand">Olive Garden Rewards</span>
   </div>
+
+  <div class="step-tag">Step 2 of 2 — Almost There!</div>
 
   <div class="hero">
-    <div class="hero-badge">STUDENT ROAD TRIP REWARD</div>
-    <h1>Claim Up To <span class="amt">$500</span> Towards Your Buc-ee's Road Trip Haul</h1>
-    <p class="sub">Snacks, gas, gear — put it toward your next stop. Takes about 2 minutes to check eligibility.</p>
+    <h1>Get Up To <span class="amount">$750</span><br>Toward Olive Garden</h1>
+    <p>Complete your registration below to unlock your reward.</p>
   </div>
 
-  <div class="step2-banner">
-    <strong>Step 2 of 2 — Almost There!</strong>
-    <span>Finish the steps below to unlock your reward</span>
+  <div class="trust-strip">
+    <div>No Cost</div>
+    <div>Takes 10 Min</div>
+    <div>US Only</div>
+    <div>Verified</div>
   </div>
+
+  <a href="https://trksy.org/aff_c?offer_id=4334&aff_id=23543&source=oliver" class="cta-btn">Claim My $750 Now</a>
+  <div class="cta-sub">No purchase necessary to enter</div>
 
   <div class="steps">
     <h2>How It Works</h2>
-    <div class="step-item">
-      <div class="step-num">1</div>
-      <div class="step-text"><b>Click Claim Now</b> below to start your reward check</div>
+    <div class="step">
+      <div class="num">1</div>
+      <div class="txt"><b>Click Claim Now</b> to start your registration</div>
     </div>
-    <div class="step-item">
-      <div class="step-num">2</div>
-      <div class="step-text">Enter your <b>basic info</b> to confirm eligibility</div>
+    <div class="step">
+      <div class="num">2</div>
+      <div class="txt"><b>Enter your basic info</b> to verify eligibility</div>
     </div>
-    <div class="step-item">
-      <div class="step-num">3</div>
-      <div class="step-text">Complete <b>3 to 5 sponsored deals</b> to unlock your reward amount</div>
+    <div class="step">
+      <div class="num">3</div>
+      <div class="txt"><b>Complete 3 to 5 sponsored deals</b> to unlock your reward</div>
     </div>
-    <div class="step-item">
-      <div class="step-num">4</div>
-      <div class="step-text">Get your <b>Buc-ee's reward</b> — up to $500 towards your haul</div>
+    <div class="step">
+      <div class="num">4</div>
+      <div class="txt"><b>Enjoy your $750</b> toward Olive Garden</div>
     </div>
   </div>
 
-  <div class="cta-wrap">
-    <a href="https://giftclick.org/aff_c?offer_id=2085&aff_id=23543&source=bruce" class="cta-btn">Claim My Reward Now</a>
-    <p class="cta-sub">No purchase necessary. Takes about 2 minutes.</p>
-  </div>
+  <div class="social-proof">2,100+ people claimed this month</div>
 
-  <div class="trust-row">
-    <div class="trust-item"><b>Free</b>To check</div>
-    <div class="trust-item"><b>~2 min</b>To complete</div>
-    <div class="trust-item"><b>Secure</b>Info protected</div>
-  </div>
+  <a href="https://trksy.org/aff_c?offer_id=4334&aff_id=23543&source=oliver" class="cta-btn">Continue Registration</a>
 
   <div class="faq">
-    <h3>Common Questions</h3>
+    <h2>Frequently Asked Questions</h2>
     <div class="faq-item">
       <div class="q">Is this actually free?</div>
-      <div class="a">Yes — checking your eligibility costs nothing. You'll just need to complete a few quick sponsored offers to unlock the full reward amount.</div>
+      <div class="a">Yes. There is no cost to register. You just need to complete the steps shown to unlock your reward.</div>
     </div>
     <div class="faq-item">
       <div class="q">How long does it take?</div>
-      <div class="a">Most people finish in under 5 minutes once they start the steps.</div>
+      <div class="a">Most people finish registration and eligibility steps in about 10 minutes.</div>
     </div>
     <div class="faq-item">
-      <div class="q">Do I need to be a student?</div>
-      <div class="a">This reward is open to anyone 18+. You do not need to be enrolled in school to qualify.</div>
+      <div class="q">What can I use the $750 on?</div>
+      <div class="a">Your reward is applied toward Olive Garden purchases once your registration is complete.</div>
     </div>
     <div class="faq-item">
-      <div class="q">What can I use it on?</div>
-      <div class="a">Your reward can go towards snacks, drinks, gas, and gear on your next Buc-ee's stop.</div>
+      <div class="q">Do I need to be an Olive Garden member?</div>
+      <div class="a">No membership is required. This offer is open to anyone 18 and older in the US.</div>
     </div>
   </div>
 
-  <div class="cta-wrap second">
-    <a href="https://giftclick.org/aff_c?offer_id=2085&aff_id=23543&source=bruce" class="cta-btn">Claim My Reward Now</a>
+  <div class="footer">
+    This site is not affiliated with, endorsed by, or sponsored by Olive Garden or Darden Restaurants, Inc. All trademarks are property of their respective owners. Completion of sponsored offers may be required to unlock rewards.
   </div>
-
-  <footer>
-    <p>This site is not affiliated with, endorsed by, or sponsored by Buc-ee's Ltd. All trademarks are property of their respective owners. Offer requires completion of program requirements to receive full reward value. Availability may vary by region.</p>
-  </footer>
 
 </div>
 </body>
